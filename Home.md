@@ -1,0 +1,1 @@
+This is a solution to the thermodynamics programming assignment assigned by justin lapp in spring 2018
